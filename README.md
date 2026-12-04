@@ -9,7 +9,7 @@ The program converts a grayscale image represented using single-precision floati
 
 The C program handles file input, memory allocation, function calls, output display, and performance measurement. The Assembly function performs the pixel conversion using scalar SIMD floating-point instructions.
 
-https://drive.google.com/file/d/1OBXK3SvNnZwhddASlExTtXs2xqYoMOQh/view?usp=sharing
+Demo Link: https://drive.google.com/file/d/1OBXK3SvNnZwhddASlExTtXs2xqYoMOQh/view?usp=sharing
 
 
 ## 2. Project Structure
