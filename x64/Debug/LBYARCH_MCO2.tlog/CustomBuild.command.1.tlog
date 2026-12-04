@@ -1,0 +1,2 @@
+^C:\USERS\USER\DOWNLOADS\LBYARCH_MCO2\LBYARCH_MCO2\IMGCONV.ASM
+"C:\Program Files (x86)\SASM\NASM\nasm.exe" -f win64 imgconv.asm

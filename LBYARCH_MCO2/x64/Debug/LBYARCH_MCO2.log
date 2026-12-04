@@ -1,0 +1,3 @@
+﻿  Performing Custom Build Tools
+  imgconv.asm:32: warning: label alone on a line without a colon might be in error [-w+label-orphan]
+  LBYARCH_MCO2.vcxproj -> C:\Users\User\Downloads\LBYARCH_MCO2\x64\Debug\LBYARCH_MCO2.exe
