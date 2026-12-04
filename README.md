@@ -81,10 +81,7 @@ The benchmarking procedure is as follows:
 
 The average execution time is calculated using:
 
-\[
-\text{Average Time} =
-\frac{\text{Total Execution Time}}{\text{Number of Runs}}
-\]
+Average Time = Total Execution Time/Number of Runs
 
 The benchmark measures only the Assembly conversion function. File reading, memory allocation, and image display are excluded.
 
