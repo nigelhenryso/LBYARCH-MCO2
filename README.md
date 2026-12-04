@@ -3,11 +3,13 @@
 Author: Nigel Henry So  
 Section: S30G
 
-## 1. Project Overview
+## 1. Project Overview and Demo Link
 
 The program converts a grayscale image represented using single-precision floating-point values into an 8-bit unsigned integer representation.
 
 The C program handles file input, memory allocation, function calls, output display, and performance measurement. The Assembly function performs the pixel conversion using scalar SIMD floating-point instructions.
+
+https://drive.google.com/file/d/1OBXK3SvNnZwhddASlExTtXs2xqYoMOQh/view?usp=sharing
 
 
 ## 2. Project Structure
@@ -155,7 +157,7 @@ The following screenshot shows the program execution and the converted grayscale
 
 The output is checked against the expected values to verify that the conversion function processes the input pixels correctly.
 
-## 11. Authors
+## 8. Authors
 
 Nigel Henry So
 Section: S30G
