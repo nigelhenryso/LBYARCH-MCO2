@@ -94,9 +94,9 @@ The following table contains the performance results for the three image sizes.
 
 | Image Size | Number of Runs | Average Execution Time |
 |---|---:|---:|
-| 10 × 10 | 30 | 0.000000112 seconds |
-| 100 × 100 | 30 | 0.000007550 seconds |
-| 1000 × 1000 | 30 | 0.000507066 seconds |
+| 10 × 10 | 50 | 0.000000112 seconds |
+| 100 × 100 | 50 | 0.000007550 seconds |
+| 1000 × 1000 | 50 | 0.000507066 seconds |
 
 ## 6. Expected Program Output
 
@@ -144,7 +144,7 @@ The resulting 8-bit integer values are then compared with the expected output.
 102 105 107 110 112 115 117 120 122 125
 128 130 133 135 138 140 143 145 148 150
 153 156 158 161 163 166 168 171 173 176
-179 191 184 186 189 191 194 196 199 201
+178 181 184 186 189 191 194 196 199 201
 204 207 209 212 214 217 219 222 224 227
 230 232 235 237 240 242 245 247 250 252
 ```
