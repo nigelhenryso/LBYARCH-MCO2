@@ -152,7 +152,7 @@ The resulting 8-bit integer values are then compared with the expected output.
 ### Program Output
 
 The following screenshot shows the program execution and the converted grayscale image.
-![Program Output](screenshots/program_output.png)
+![Program Output](screenshots/output.png)
 
 ## Correctness Check
 
