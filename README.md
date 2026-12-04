@@ -152,9 +152,9 @@ The resulting 8-bit integer values are then compared with the expected output.
 ### Program Output
 
 The following screenshot shows the program execution and the converted grayscale image.
+![Program Output](screenshots/program_output.png)
 
 ## Correctness Check
-(screenshots/program_output.png)
 
 The output is checked against the expected values to verify that the conversion function processes the input pixels correctly.
 
